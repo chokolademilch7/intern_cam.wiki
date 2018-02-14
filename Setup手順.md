@@ -13,4 +13,4 @@ $ cd /path/to/local/repository
 $ npm run start
 ```
 
-access [http://localhost:9000/]
+access [here](http://localhost:9000/)
